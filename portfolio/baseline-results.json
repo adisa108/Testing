@@ -30,7 +30,8 @@
   },
   "limitations": [
     "WebKit unavailable on local macOS 13; verified in Ubuntu CI",
-    "Pages setup, remote deployment, and public smoke pending"
+    "Learner modules and capstone remain pending",
+    "Merge protection has not been configured or verified"
   ],
   "hosted_reference": {
     "run_url": "https://github.com/adisa108/Testing/actions/runs/46715839983",
@@ -48,5 +49,20 @@
     "duration_seconds": 17.9,
     "artifact_url": "https://github.com/adisa108/Testing/actions/runs/46715839983/artifacts/15524472080",
     "deployment": "skipped: Pages not enabled"
+  },
+  "delivery_verification": {
+    "source_commit": "10e8144a6e7ab2134079df68d55db14bfa43fee5",
+    "run_url": "https://github.com/adisa108/Testing/actions/runs/46719084984",
+    "site_url": "https://adisa108.github.io/Testing/",
+    "quality": "passed",
+    "build": "passed",
+    "deploy": "passed",
+    "public_smoke": {
+      "passed": 1,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 0,
+      "duration_seconds": 1.4
+    }
   }
 }
