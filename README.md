@@ -1,6 +1,10 @@
 # Playwright + TypeScript: QA Automation Portfolio
 
+[![Quality and delivery](https://github.com/adisa108/Testing/actions/workflows/quality.yml/badge.svg)](https://github.com/adisa108/Testing/actions/workflows/quality.yml)
+
 A practical course from your first automated browser test to a GitHub Actions delivery pipeline. Build a portfolio that shows test judgment, maintainable code, and a documented failure → diagnosis → fix → verification loop.
+
+**Verified hosted baseline:** [51 checks passed across Chromium, Firefox, and WebKit](https://github.com/adisa108/Testing/actions/runs/46715839983). Deployment is pending Pages setup.
 
 **Start:** [Course map](COURSE.md) · [Setup](docs/SETUP.md) · [Progress](portfolio/PROGRESS.md) · [Feedback runbook](docs/FEEDBACK-LOOPS.md)
 

@@ -1,6 +1,6 @@
 {
   "recorded_on": "2026-12-01",
-  "scope": "Supplied reference scaffold; not learner completion or a GitHub-hosted run",
+  "scope": "Supplied reference scaffold; local and hosted checks, not learner completion",
   "environment": {
     "node": "24.17.0",
     "os": "macOS 13",
@@ -29,7 +29,24 @@
     }
   },
   "limitations": [
-    "WebKit unavailable on macOS 13; configured for Ubuntu CI, not yet exercised",
-    "GitHub workflow execution and remote Pages deployment pending authenticated publication and account configuration"
-  ]
+    "WebKit unavailable on local macOS 13; verified in Ubuntu CI",
+    "Pages setup, remote deployment, and public smoke pending"
+  ],
+  "hosted_reference": {
+    "run_url": "https://github.com/adisa108/Testing/actions/runs/46715839983",
+    "commit_sha": "e1d5f712383c88de1876747df9cc227d3908989e",
+    "environment": "ubuntu-latest / GitHub Actions",
+    "browsers": [
+      "chromium",
+      "firefox",
+      "webkit"
+    ],
+    "passed": 51,
+    "failed": 0,
+    "flaky": 0,
+    "skipped": 0,
+    "duration_seconds": 17.9,
+    "artifact_url": "https://github.com/adisa108/Testing/actions/runs/46715839983/artifacts/15524472080",
+    "deployment": "skipped: Pages not enabled"
+  }
 }

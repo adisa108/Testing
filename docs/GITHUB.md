@@ -1,5 +1,7 @@
 # GitHub publication and workflow setup
 
+**Publication verified December 1, 2026:** the course is on `master`, and [the first hosted quality run passed](https://github.com/adisa108/Testing/actions/runs/46715839983). Pages configuration and merge protection remain account setup steps below. The publication commands also apply when setting up another local clone.
+
 Destination: https://github.com/adisa108/Testing . Its existing default branch is `master`; the supplied workflows target that branch and preserve its history. If you change the default branch, update workflow triggers, the deployment condition, and documentation together.
 
 ## Publish this prepared repository
