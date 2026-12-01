@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "name": "Testing Notebook",
+    "price": 12
+  },
+  {
+    "id": 2,
+    "name": "Bug Hunter Mug",
+    "price": 18
+  },
+  {
+    "id": 3,
+    "name": "Locator Cheat Sheet",
+    "price": 5
+  }
+]

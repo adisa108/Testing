@@ -1,0 +1,35 @@
+{
+  "recorded_on": "2026-12-01",
+  "scope": "Supplied reference scaffold; not learner completion or a GitHub-hosted run",
+  "environment": {
+    "node": "24.17.0",
+    "os": "macOS 13",
+    "playwright": "1.61.1"
+  },
+  "full_reference": {
+    "command": "npx playwright test --project=chromium --project=firefox",
+    "stats": {
+      "startTime": "2026-12-01T16:58:21.281Z",
+      "duration": 43167.012,
+      "expected": 34,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "static_smoke": {
+    "command": "BASE_URL=http://127.0.0.1:4174/Testing/ CI=true npm run test:smoke",
+    "stats": {
+      "startTime": "2026-12-01T17:00:22.686Z",
+      "duration": 4679.3189999999995,
+      "expected": 1,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "limitations": [
+    "WebKit unavailable on macOS 13; configured for Ubuntu CI, not yet exercised",
+    "GitHub workflow execution and remote Pages deployment pending authenticated publication and account configuration"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "playwright-portfolio-course",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A hands-on Playwright and TypeScript portfolio course with GitHub Actions and deployment feedback loops.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node app/server.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "playwright test",
+    "test:smoke": "playwright test tests/smoke.spec.ts --project=chromium",
+    "test:chromium": "playwright test --project=chromium",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report",
+    "feedback": "node scripts/feedback.mjs",
+    "build": "node scripts/build.mjs",
+    "check": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.61.1",
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}

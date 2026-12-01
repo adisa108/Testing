@@ -1,0 +1,32 @@
+name: Scheduled regression
+on:
+  schedule:
+    - cron: '17 11 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npx playwright install --with-deps
+      - run: npm test
+      - name: Explain regression feedback
+        if: ${{ always() }}
+        run: npm run feedback
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() }}
+        with:
+          name: nightly-evidence-${{ github.run_attempt }}
+          path: |
+            playwright-report/
+            test-results/
+          retention-days: 14

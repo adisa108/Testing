@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quality Corner</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header>
+      <p class="eyebrow">PLAYWRIGHT PRACTICE SHOP</p>
+      <h1>Quality Corner</h1>
+      <p>A browser-testing lab. Practice orders only; no payments or personal data are stored.</p>
+    </header>
+
+    <main>
+      <section aria-labelledby="products-title">
+        <div class="section-heading">
+          <h2 id="products-title">Products</h2>
+          <p>Cart: <strong data-testid="cart-count">0</strong></p>
+        </div>
+        <div id="products" class="product-grid" aria-live="polite"></div>
+      </section>
+
+      <section aria-labelledby="signup-title" class="panel">
+        <h2 id="signup-title">Join the testing club</h2>
+        <form id="signup-form">
+          <label for="name">Name</label>
+          <input id="name" name="name" autocomplete="name" required />
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required />
+
+          <label for="role">Testing experience</label>
+          <select id="role" name="role">
+            <option value="new">Brand new</option>
+            <option value="some">Some experience</option>
+            <option value="pro">Professional</option>
+          </select>
+
+          <label class="checkbox">
+            <input name="updates" type="checkbox" />
+            Send me testing tips
+          </label>
+          <button type="submit">Join club</button>
+        </form>
+        <p id="signup-message" role="status"></p>
+      </section>
+      <section class="panel" aria-labelledby="checkout-title">
+        <h2 id="checkout-title">Practice checkout</h2>
+        <p>Subtotal: <span data-testid="subtotal">$0.00</span></p>
+        <form id="checkout-form">
+          <label for="customer">Customer name</label>
+          <input id="customer" required />
+          <label for="checkout-email">Order email</label>
+          <input id="checkout-email" type="email" required />
+          <label for="coupon">Coupon</label>
+          <input id="coupon" />
+          <button type="submit">Place practice order</button>
+          <button type="button" id="reset-cart">Empty cart</button>
+        </form>
+        <p id="checkout-message" role="status" aria-label="Order result"></p>
+      </section>
+    </main>
+
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>

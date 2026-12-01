@@ -1,0 +1,9 @@
+node_modules/
+playwright-report/
+test-results/
+site/
+.env
+.env.*
+!.env.example
+.DS_Store
+playwright/.auth/
